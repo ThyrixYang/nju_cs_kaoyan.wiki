@@ -16,3 +16,9 @@
 ### [2018南大CS考研复试笔试答案](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/2018%E5%8D%97%E5%A4%A7CS%E8%80%83%E7%A0%94%E5%A4%8D%E8%AF%95%E7%AC%94%E8%AF%95%E7%AD%94%E6%A1%88)
 
 ### [2018南大CS考研机试答案](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/2018%E5%8D%97%E5%A4%A7CS%E8%80%83%E7%A0%94%E6%9C%BA%E8%AF%95%E7%AD%94%E6%A1%88)
+
+## 经验帖
+
+暂无
+
+欢迎贡献关于考研南大CS的各类经验帖（包括英语数学政治等）
