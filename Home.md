@@ -1,1 +1,2 @@
-Welcome to the nju_cs_kaoyan wiki!
+这是南京大学2018考研题目回忆专用Wiki。
+要参与贡献可在issue发布，或者联系thyrixyang@gmail.com
