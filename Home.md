@@ -23,3 +23,5 @@ invite link： https://github.com/ThyrixYang/nju_cs_kaoyan/invitations
 3.证明Catalan数的公式。（by 咸鱼）
 
 欢迎贡献关于考研南大CS的各类经验帖（包括英语数学政治等）
+
+学弟学妹有问题的话可以加群。在issue问的话大概可能会有大佬回答吧。。。
