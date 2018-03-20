@@ -19,6 +19,6 @@
 
 ## 经验帖
 
-暂无
+### [2周845专业课复习时间没做过真题104分经验贴](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/2%E5%91%A8845%E4%B8%93%E4%B8%9A%E8%AF%BE%E5%A4%8D%E4%B9%A0%E6%97%B6%E9%97%B4%E6%B2%A1%E5%81%9A%E8%BF%87%E7%9C%9F%E9%A2%98104%E5%88%86%E7%BB%8F%E9%AA%8C%E8%B4%B4)
 
 欢迎贡献关于考研南大CS的各类经验帖（包括英语数学政治等）
