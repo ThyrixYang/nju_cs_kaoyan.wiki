@@ -15,7 +15,7 @@ invite link： https://github.com/ThyrixYang/nju_cs_kaoyan/invitations
 
 
 一条贡献应该有
-题号 题面 贡献者署名(不写也行）
+题号（忘了题号不写也行，注意和别的题分开） 题面 贡献者署名(不写也行）
 
 如果要添加已经有的题目或答案的不同版本，请添加在已有条目的下方，并注意以署名或其他方式区分一下
 
