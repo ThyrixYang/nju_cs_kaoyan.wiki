@@ -15,7 +15,7 @@ invite link： https://github.com/ThyrixYang/nju_cs_kaoyan/invitations
 
 
 一条贡献应该有
-题号 题面 贡献者署名
+题号 题面 贡献者署名(不写也行）
 
 例如：
 3.证明Catalan数的公式。（by 咸鱼）
