@@ -22,4 +22,4 @@ invite link： https://github.com/ThyrixYang/nju_cs_kaoyan/invitations
 
 github支持LaTaX公式，尽量直接打公式，如：
 
-$$ \sum_n^m i $$
+$$$ \sum_n^m i $$$
