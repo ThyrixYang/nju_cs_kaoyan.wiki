@@ -19,7 +19,3 @@ invite link： https://github.com/ThyrixYang/nju_cs_kaoyan/invitations
 
 例如：
 3.证明Catalan数的公式。（by 咸鱼）
-
-github支持LaTaX公式，尽量直接打公式，如：
-
-$$$ \sum_n^m i $$$
