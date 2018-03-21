@@ -26,4 +26,6 @@
 
 ### [经验贴by Polarsun](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4by-Polarsun)
 
+### [政治70经验帖 by佚名](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E6%94%BF%E6%B2%BB70%E7%BB%8F%E9%AA%8C%E5%B8%96-by%E4%BD%9A%E5%90%8D)
+
 欢迎贡献关于考研南大CS的各类经验帖（包括专业课英语数学政治，考研感悟，心路历程。。等）
