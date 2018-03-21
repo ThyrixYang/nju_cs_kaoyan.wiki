@@ -30,4 +30,6 @@
 
 ### [初试362经验贴byPinkman](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E5%88%9D%E8%AF%95362%E7%BB%8F%E9%AA%8C%E8%B4%B4byPinkman)
 
+### [经验贴 by 周小伦](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4--by-%E5%91%A8%E5%B0%8F%E4%BC%A6)
+
 欢迎贡献关于考研南大CS的各类经验帖（包括专业课英语数学政治，考研感悟，心路历程。。等）
