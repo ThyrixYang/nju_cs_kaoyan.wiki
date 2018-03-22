@@ -32,4 +32,8 @@
 
 ### [经验贴 by 周小伦](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4--by-%E5%91%A8%E5%B0%8F%E4%BC%A6)
 
+### [经验贴 by 斗芽（375大佬）](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E6%96%97%E8%8A%BD%EF%BC%88375%E5%A4%A7%E4%BD%AC%EF%BC%89)
+
+### [佛系考研食用指南 by 猪精少女](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E4%BD%9B%E7%B3%BB%E8%80%83%E7%A0%94%E9%A3%9F%E7%94%A8%E6%8C%87%E5%8D%97by%E7%8C%AA%E7%B2%BE%E5%B0%91%E5%A5%B3)
+
 欢迎贡献关于考研南大CS的各类经验帖（包括专业课英语数学政治，考研感悟，心路历程。。等）
