@@ -38,4 +38,6 @@
 
 ### [英语一82分复习经验_Merven](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E8%8B%B1%E8%AF%AD%E4%B8%8082%E5%88%86%E5%A4%8D%E4%B9%A0%E7%BB%8F%E9%AA%8C___Merven)
 
+### [四个月跨考353+复试240教训贴 by zhuynan](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/2018NJUCS%E8%B7%A8%E8%80%83%E4%B8%93%E7%A1%95%E5%9B%9B%E4%B8%AA%E6%9C%88353-%E5%A4%8D%E8%AF%95240%E6%95%99%E8%AE%AD%E8%B4%B4-by-zhuynan)
+
 欢迎贡献关于考研南大CS的各类经验帖（包括专业课英语数学政治，考研感悟，心路历程。。等）
