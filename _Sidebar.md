@@ -36,4 +36,6 @@
 
 ### [佛系考研食用指南 by 猪精少女](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E4%BD%9B%E7%B3%BB%E8%80%83%E7%A0%94%E9%A3%9F%E7%94%A8%E6%8C%87%E5%8D%97by%E7%8C%AA%E7%B2%BE%E5%B0%91%E5%A5%B3)
 
+### [英语一82分复习经验_Merven](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E8%8B%B1%E8%AF%AD%E4%B8%8082%E5%88%86%E5%A4%8D%E4%B9%A0%E7%BB%8F%E9%AA%8C___Merven)
+
 欢迎贡献关于考研南大CS的各类经验帖（包括专业课英语数学政治，考研感悟，心路历程。。等）
