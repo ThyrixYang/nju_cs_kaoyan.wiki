@@ -28,7 +28,7 @@
 
 ### [政治70经验帖 by佚名](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E6%94%BF%E6%B2%BB70%E7%BB%8F%E9%AA%8C%E5%B8%96-by%E4%BD%9A%E5%90%8D)
 
-### [初试362经验贴byPinkman](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E5%88%9D%E8%AF%95362%E7%BB%8F%E9%AA%8C%E8%B4%B4byPinkman)
+### [跨考初试362复试231经验贴byPinkman](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E8%B7%A8%E8%80%83%E5%88%9D%E8%AF%95362%E5%A4%8D%E8%AF%95231%E7%BB%8F%E9%AA%8C%E8%B4%B4byPinkman)
 
 ### [经验贴 by 周小伦](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4--by-%E5%91%A8%E5%B0%8F%E4%BC%A6)
 
