@@ -24,4 +24,6 @@ invite link： https://github.com/ThyrixYang/nju_cs_kaoyan/invitations
 
 欢迎贡献关于考研南大CS的各类经验帖（包括英语数学政治等）
 
-不知道19的有没有人这样搞wiki，有的话叫我互相加个链接吧．．．
+[通往未来的大门。。。](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki)
+
+
