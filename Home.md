@@ -1,3 +1,5 @@
+## [2019 Wiki](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki)
+
 这是南京大学2018考研题目回忆专用Wiki。
 
 要参与贡献可直接在issue发布，或者联系thyrixyang@gmail.com
@@ -24,6 +26,6 @@ invite link： https://github.com/ThyrixYang/nju_cs_kaoyan/invitations
 
 欢迎贡献关于考研南大CS的各类经验帖（包括英语数学政治等）
 
-[转眼间一年已经过去，通往未来的大门已经打开。。。](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki)
+
 
 
