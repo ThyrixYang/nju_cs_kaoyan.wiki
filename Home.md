@@ -1,4 +1,4 @@
-## [2019 Wiki](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki)
+## [主页（历年wiki链接）](https://github.com/nju-kaoyan/nju_csai_kaoyan)
 
 这是南京大学2018考研题目回忆专用Wiki。
 
